@@ -1,0 +1,168 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5efe6;
+    color: #38291f;
+}
+
+.cabecalho {
+    background-color: #38291f;
+    color: white;
+    padding: 25px 50px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cabecalho h1 {
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:houver {
+    color: #d9b58c;
+}
+
+.banner h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.banner p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #38291f;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.botao:hover {
+    background-color: #684b36;
+}
+
+.catalogo {
+    padding: 70px 50px;
+}
+
+.catalogo h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.lista-livros {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.livro {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px #00000015;
+}
+
+.livro img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.livro h3 {
+    margin: 20px 0 10px;
+}
+
+.livro p {
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.livro span {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.livro button {
+    background-color: #38291f;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.livro button:hover {
+    background-color: #684b36;
+}
+
+.sobre {
+    background-color: #e6d7c5;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.sobre h2 {
+    margin-bottom: 20px;
+}
+
+.sobre p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #38291f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 768px) {
+    .cabecalho {
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .banner h2 {
+        font-size: 30px;
+    }
+
+    .catalogo {
+        padding: 50px 20px;
+    }
+
+    .lista-livros {
+        grid-template-columns: 1fr;
+    }
+}
