@@ -12,6 +12,10 @@
     <h1>Livraria Encanto</h1>
 
     <nav>
+        <div class="carrinho">
+            Carrinho: <span id="quantidade">0</span> Livros
+            <p>Total: R$ <span id="total">0.00</span></p>
+        </div>
         <a href="#inicio">Início</a>
         <a href="#livros">Livros</a>
         <a href="#sobre">Sobre</a>
@@ -47,7 +51,13 @@
 
             <span>R$ 39,90</span>
 
-            <button>Comprar</button>
+            <button 
+            class="comprar"
+            data-nome="O Jardim das histórias"
+            data-preco="39.90"
+            >
+            Comprar
+         </button>
         </article>
 
         <article class="livro">
@@ -61,7 +71,13 @@
 
             <span>R$ 45,90</span>
 
-            <button>Comprar</button>
+            <button 
+            class="comprar"
+            data-nome="Segredos da Imaginação"
+            data-preco="45.90"
+            >
+            Comprar
+          </button>
         </article>
 
         <article class="Livro">
@@ -75,7 +91,13 @@
 
                  <span>R$ 32,90</span>
 
-                 <button>Comprar</button>
+                 <button 
+                 class="comprar"
+                 data-nome="O Caminho das Palavras"
+                 data-preco="32.90"
+                 >
+                 Comprar
+                </button>
         </article>
         </div>
 
