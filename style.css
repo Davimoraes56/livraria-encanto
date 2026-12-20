@@ -186,3 +186,84 @@ footer {
         margin-top: 10px;
     }
 }
+
+.carrinho {
+    background-color: white;
+    margin: 40px 50px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #00000015;
+}
+
+.carrinho h2 {
+    margin-bottom: 25px;
+}
+
+items-carrinho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.info-item {
+    flex: 1;
+}
+
+.info-item h3 {
+    margin-bottom: 10px;
+}
+
+.ifo-item p {
+    color: #777;
+}
+
+.controles-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.controles-item button {
+    border: none;
+    background-color: #38291f;
+    color: white;
+    padding: 8px 12px;
+    border-radius:  5px;
+    cursor: pointer;
+}
+
+.controles-item button:hover {
+    background-color: #684b36;
+}
+
+.remover-item {
+    background-color: #a83232 !important;
+}
+
+.resumo-carrinho {
+    text-align: right;
+    margin-top: 30px;
+}
+
+.resumo-carrinho h3 {
+    margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+    .carrinho {
+        margin: 30px 20px;
+        padding: 20px;
+    }
+
+    .item-carrinho {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .controles-item {
+        flex-wrap: wrap;
+    }
+}
