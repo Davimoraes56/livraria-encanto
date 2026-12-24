@@ -267,3 +267,104 @@ items-carrinho {
         flex-wrap: wrap;
     }
 }
+
+.detalhes-livro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    max-width: 1000px;
+    margin: 70px auto;
+    padding: 30px;
+    align-items: center;
+}
+
+.capa-livro img {
+    width: 100%;
+    max-width: 450px;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px #00000020;
+}
+
+.informacoes-livro {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.informacoes-livro h2 {
+    font-size: 36px;
+    color: #38291f;
+}
+
+.informacoes-livro #categoria {
+    color: #8b5e3c;
+    font-weight: bold;
+}
+
+.informacoes-livro #descricao {
+    line-height: 1.8;
+    color: #555;
+}
+
+.informacoes-livro h3 {
+    font-size: 28px;
+}
+
+#comprar-detalhes {
+    background-color: #38291f;
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#comprar-detalhes:hover {
+    background-color: #684b36;
+}
+
+#mensagem {
+    color: #267344;
+    font-weight: bold;
+}
+
+.informacoes-livro a {
+    color: #684b36;
+    text-decoration: none;
+}
+
+.informacoes-livro a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .detalhes-livro {
+        grid-template-columns: 1fr;
+        margin: 30px auto;
+        padding: 20px;
+        gap: 30px;
+    }
+
+    .capa-livro img {
+        height: 400px;
+    }
+
+    .informacoes-livro h2 {
+        font-size: 28px;
+    }
+}
+
+.detalhes-link {
+    display: block;
+    margin-top: 15px;
+    color: #684b36;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.detalhes-link:hover {
+    text-decoration: underline;
+}
