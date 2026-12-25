@@ -368,3 +368,43 @@ items-carrinho {
 .detalhes-link:hover {
     text-decoration: underline;
 }
+
+.controles-catalogo {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+#buscar-livros,
+#filtro-categoria {
+    padding: 12px;
+    border: 1px solid #b89b7b;
+    border-radius: 8px;
+    background-color: #fffaf2;
+    color: #4b3022;
+    font-size: 16px;
+}
+
+#busca-livros {
+    flex: 1;
+    min-width: 220px;
+}
+
+#mensagem-catalogo {
+    color: #6b4935;
+    font-size: 18px;
+    text-align: center;
+    margin: 25px 0;
+}
+
+@media (max-width: 600px) {
+    .controles-catalogo {
+        flex-direction: column;
+    }
+
+    #busca-livros,
+    #filtro-categoria {
+        width: 100%;
+    }
+}
