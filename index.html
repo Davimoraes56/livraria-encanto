@@ -53,10 +53,37 @@
  <main>
     <section class="catalogo" id="livros">
 
+        <div class="controles-catalogo">
+
+            <input 
+            type="search" 
+            id="busca-livros"
+            placeholder="Buscar um livro pelo nome..."
+            aria-label="Buscar livros pelo nome"
+            />
+
+            <select id="filtro-categoria" aria-label="Filtrar por categoria">
+            <option value="todos">Todas as categorias</option>
+            <option value="fantasia">Fantasia</option>
+            <option value="aventura">Aventura</option>
+            <option value="literatura">Literatura</option>
+        </select>
+
+        </div>
+
+        <p id="mensagem-catalogo" hidden>
+            Nenhum livro encontrado.
+        </p>
+
+        
+
         <h2>Livros em destaque</h2>
 
         <div class="lista-livros">
-                 <article class="livro">
+            <article class="livro" 
+            data-titulo="O jardim das Histórias"
+            data-categoria="fantasia"
+            >
             <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f" 
                  alt="Livros empilhados"
             >
@@ -80,7 +107,11 @@
         </a>
         </article>
 
-        <article class="livro">
+        <article 
+        class="livro" 
+        data-titulo="Segredos da Imaginação"
+        data-categoria="aventura"
+        >
             <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794" 
                  alt="Livros em uma estante"
             >
@@ -103,7 +134,11 @@
          </a>
         </article>
 
-        <article class="Livro">
+        <article 
+        class="Livro" 
+        data-titulo="O Caminho das Palavras"
+        data-categoria="literatura"
+        >
             <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc" 
                  alt="Livro aberto em uma mesa"
                  >

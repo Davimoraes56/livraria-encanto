@@ -130,3 +130,62 @@ function atualizarCarrinho() {
 }
 
 atualizarCarrinho();
+
+const campoBusca = document.querySelector('#busca-livros');
+
+const filtroCategoria = document.querySelector(
+    '#filtro-categoria'
+);
+
+const livros = document.querySelectorAll('.livro');
+
+const mensagemCatalogo = document.querySelector(
+ '#mensagem-catalogo'
+);
+
+function normalizarTexto(texto) {
+    return texto
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g,'');
+}
+
+function filtrarLivros() {
+    const busca = normalizarTexto(campoBusca.value);
+
+    const categoriaSelecionada = filtroCategoria.value;
+
+    let quantidadeEncontrada = 0;
+
+    livros.forEach(function (livro) {
+        const titulo = normalizarTexto(
+            livro.dataset.titulo
+        );
+
+        const categoria = livro.dataset.categoria;
+
+        const correspondeBusca = titulo.includes(busca);
+
+        const correspondeCategoria = 
+        categoriaSelecionada === 'todos' || 
+        categoria === categoriaSelecionada;
+
+        const mostrar = 
+        correspondeBusca && correspondeCategoria;
+
+        livro.hidden = !mostrar;
+
+        if  (mostrar) {
+            quantidadeEncontrada++;
+        }
+    });
+
+    mensagemCatalogo.hidden = quantidadeEncontrada > 0;
+}
+
+campoBusca.addEventListener('input', filtrarLivros);
+
+filtroCategoria.addEventListener(
+    'change',
+    filtrarLivros
+);
