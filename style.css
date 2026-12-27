@@ -408,3 +408,24 @@ items-carrinho {
         width: 100%;
     }
 }
+
+#ordenacao-livros {
+    padding: 12px;
+    border: 1px solid #b89b7b;
+    border-radius: 8px;
+    background-color: #fffaf2;
+    color: #4b3022;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#ordenacao-livros:focus {
+    outline: 2px solid #8b6245;
+    outline-offset: 2px;
+}
+
+label[for="ordenacao-livros"] {
+    color: #4b3022;
+    font-weight: bold;
+    margin-right: 8px;
+}

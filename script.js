@@ -189,3 +189,64 @@ filtroCategoria.addEventListener(
     'change',
     filtrarLivros
 );
+
+const catalogoLivros = document.querySelector(
+    '#catalogo-livros'
+);
+
+const selectorOrdenacao = document.querySelector(
+    '#ordenacao-livros'
+);
+
+const listaLivros = Array.from(livros);
+
+function ordenarLivros() {
+    const tipoOrdenacao = selectorOrdenacao.value;
+
+    const livrosOrdenados = [...listaLivros];
+
+    if (tipoOrdenacao === 'nome') {
+        livrosOrdenados.sort(function (a, b) {
+            const nomeA = a.dataset.titulo;
+            const nomeB = b.dataset.titulo;
+
+            return nomeA.localeCompare(nomeB);
+        });
+    }
+
+    if (tipoOrdenacao === 'menor-preco') {
+        livrosOrdenados.sort(function (a, b) {
+            const precoA = Number(a.dataset.preco);
+            const precoB = Number(b.dataset.preco);
+
+            return precoA - precoB;
+        });
+    }
+
+    if (tipoOrdenacao === 'maior-preco') {
+        livrosOrdenados.sort(function (a, b) {
+            const precoA = Number(a.dataset.preco);
+            const precoB = Number(b.dataset.preco);
+
+            return precoB  - precoA;
+        });
+    }
+
+    if (tipoOrdenacao === 'original') {
+        livrosOrdenados.sort(function (a, b) {
+            return listaLivros.indexOf(a) -
+             listaLivros.indexOf(b);
+        });
+    }
+
+    livrosOrdenados.forEach(function (livro) {
+        catalogoLivros.appendChild(livro);
+    });
+
+    filtrarLivros();
+}
+
+selectorOrdenacao.addEventListener(
+    'change',
+    ordenarLivros
+);
