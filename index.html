@@ -62,6 +62,17 @@
             aria-label="Buscar livros pelo nome"
             />
 
+            <label for="ordenacao-livros">
+                Ordenar Livros:
+            </label>
+
+            <select id="ordenacao-livros">
+                <option value="original">Ordem original</option>
+                <option value="nome">Nome: A-Z</option>
+                <option value="menor-preco">Menor preço</option>
+                <option value="maior-preco">Maior preço</option>
+            </select>
+
             <select id="filtro-categoria" aria-label="Filtrar por categoria">
             <option value="todos">Todas as categorias</option>
             <option value="fantasia">Fantasia</option>
@@ -79,10 +90,11 @@
 
         <h2>Livros em destaque</h2>
 
-        <div class="lista-livros">
+        <div class="lista-livros" id="catalogo-livros">
             <article class="livro" 
-            data-titulo="O jardim das Histórias"
+            data-titulo="O jardim das histórias"
             data-categoria="fantasia"
+            data-preco="39.90"
             >
             <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f" 
                  alt="Livros empilhados"
@@ -111,6 +123,7 @@
         class="livro" 
         data-titulo="Segredos da Imaginação"
         data-categoria="aventura"
+        data-preco="45.90"
         >
             <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794" 
                  alt="Livros em uma estante"
@@ -135,9 +148,10 @@
         </article>
 
         <article 
-        class="Livro" 
+        class="livro" 
         data-titulo="O Caminho das Palavras"
         data-categoria="literatura"
+        data-preco="32.90"
         >
             <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc" 
                  alt="Livro aberto em uma mesa"
