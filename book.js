@@ -12,7 +12,7 @@ const livros = [
         nome: 'Segredo da Imaginação',
         categoria: 'Aventura',
         preco: 45.90,
-        capa: 'https://images.unsplash.com/photo-15122820790803-83ca734da794',
+        capa: 'https://images.unsplash.com/photo-1512820790803-83ca734da794',
         descricao: 'Uma jornada cheia de descobertas, desafios e lugares extraordinários que mostram como a imaginação pode abrir portas para novos mundos.'
     },
     {
